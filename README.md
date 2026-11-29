@@ -107,7 +107,9 @@
 
 </div>
 
-<!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/shorts/b2IylglWRrI"><img width="140px" src="https://i.ytimg.com/vi/b2IylglWRrI/mqdefault.jpg"></a></td>
+<!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/shorts/ip6y3ts7vjk"><img width="140px" src="https://i.ytimg.com/vi/ip6y3ts7vjk/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/ip6y3ts7vjk">Kubernetes Gateway API Explained &lpar;Goodbye Ingress&rpar; #Shorts</a><br/>Nov 29, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/shorts/b2IylglWRrI"><img width="140px" src="https://i.ytimg.com/vi/b2IylglWRrI/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/b2IylglWRrI">Docker Sandbox: How MicroVMs Stop AI Agent Breakouts #Shorts|  ADITYA JOSHI |</a><br/>Nov 27, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/1wvSPRCIJuk"><img width="140px" src="https://i.ytimg.com/vi/1wvSPRCIJuk/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/1wvSPRCIJuk">Kubernetes Explained in 60 Seconds #Shorts</a><br/>Nov 21, 2026</td></tr></table>
@@ -115,8 +117,6 @@
 <td><a href="https://www.youtube.com/shorts/aunJLokzlqQ">What Happens When You Run kubectl apply? ☸️ #Shorts | ADITYA JOSHI |</a><br/>Nov 20, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/4SpfdAfegy0"><img width="140px" src="https://i.ytimg.com/vi/4SpfdAfegy0/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/4SpfdAfegy0">Database Sharding vs Replication Explained! #Shorts|  ADITYA JOSHI |</a><br/>Nov 19, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/shorts/4lXpgOpiC9M"><img width="140px" src="https://i.ytimg.com/vi/4lXpgOpiC9M/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/4lXpgOpiC9M">Model Context Protocol Explained in 60 Seconds #Shorts | ADITYA JOSHI |</a><br/>Nov 18, 2026</td></tr></table>
 <!-- YOUTUBE:END -->
 
 

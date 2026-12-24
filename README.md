@@ -135,7 +135,6 @@
 5. ⬆️ Pushed undefined commit(s) to [adityajoshi12/AI-chrome](https://github.com/adityajoshi12/AI-chrome)
 6. ⬆️ Pushed undefined commit(s) to [adityajoshi12/AI-chrome](https://github.com/adityajoshi12/AI-chrome)
 7. ⬆️ Pushed undefined commit(s) to [adityajoshi12/AI-chrome](https://github.com/adityajoshi12/AI-chrome)
-8. ⬆️ Pushed undefined commit(s) to [adityajoshi12/agent-sandbox](https://github.com/adityajoshi12/agent-sandbox)
 <!--RECENT_ACTIVITY:end-->
 
 

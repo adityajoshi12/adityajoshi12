@@ -128,12 +128,13 @@
 ### :zap: Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [adityajoshi12/mqtt-backend](https://github.com/adityajoshi12/mqtt-backend)
+1. 💪 Opened PR [#12](undefined) in [adityajoshi12/ai-workshops](https://github.com/adityajoshi12/ai-workshops)
 2. ⬆️ Pushed undefined commit(s) to [adityajoshi12/mqtt-backend](https://github.com/adityajoshi12/mqtt-backend)
-3. ⬆️ Pushed undefined commit(s) to [adityajoshi12/ai-workshops](https://github.com/adityajoshi12/ai-workshops)
-4. 💪 Opened PR [#11](undefined) in [adityajoshi12/ai-workshops](https://github.com/adityajoshi12/ai-workshops)
-5. ⬆️ Pushed undefined commit(s) to [adityajoshi12/AI-chrome](https://github.com/adityajoshi12/AI-chrome)
-6. 💪 Opened PR [#10](undefined) in [adityajoshi12/ai-workshops](https://github.com/adityajoshi12/ai-workshops)
+3. ⬆️ Pushed undefined commit(s) to [adityajoshi12/mqtt-backend](https://github.com/adityajoshi12/mqtt-backend)
+4. ⬆️ Pushed undefined commit(s) to [adityajoshi12/ai-workshops](https://github.com/adityajoshi12/ai-workshops)
+5. 💪 Opened PR [#11](undefined) in [adityajoshi12/ai-workshops](https://github.com/adityajoshi12/ai-workshops)
+6. ⬆️ Pushed undefined commit(s) to [adityajoshi12/AI-chrome](https://github.com/adityajoshi12/AI-chrome)
+7. 💪 Opened PR [#10](undefined) in [adityajoshi12/ai-workshops](https://github.com/adityajoshi12/ai-workshops)
 <!--RECENT_ACTIVITY:end-->
 
 

@@ -134,8 +134,6 @@
 4. 💪 Opened PR [#11](undefined) in [adityajoshi12/ai-workshops](https://github.com/adityajoshi12/ai-workshops)
 5. ⬆️ Pushed undefined commit(s) to [adityajoshi12/AI-chrome](https://github.com/adityajoshi12/AI-chrome)
 6. 💪 Opened PR [#10](undefined) in [adityajoshi12/ai-workshops](https://github.com/adityajoshi12/ai-workshops)
-7. ⬆️ Pushed undefined commit(s) to [adityajoshi12/AI-chrome](https://github.com/adityajoshi12/AI-chrome)
-8. ⬆️ Pushed undefined commit(s) to [adityajoshi12/AI-chrome](https://github.com/adityajoshi12/AI-chrome)
 <!--RECENT_ACTIVITY:end-->
 
 
